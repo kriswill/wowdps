@@ -54,7 +54,7 @@ jobs:
         with:
           determinate: true
           summarize: false
-      - uses: DeterminateSystems/flakehub-cache-action@f00fba8dc0949d63cbbb7d33da7912417d588d75 # v3.24.2
+      - uses: DeterminateSystems/flakehub-cache-action@8b985f8a10a3b496a5d0373e30c8d3eeecb7f412 # v3.25.0
       - name: Install devenv
         run: nix profile add --inputs-from . nixpkgs#devenv
       - name: Expose the Actions cache service to sccache
